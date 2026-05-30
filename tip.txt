@@ -1,0 +1,2 @@
+why need nodemon 
+nodemon is autotimate, we use it to start the server again and agian without using clrt +c.
