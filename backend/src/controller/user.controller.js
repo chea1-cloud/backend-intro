@@ -1,6 +1,7 @@
 // handle the resquest
 import {User} from '../models/user.models.js';
 
+//register user
 const registerUser = async (req, res) => {
   try{
     const {username, password, email} = req.body;
@@ -29,6 +30,7 @@ const registerUser = async (req, res) => {
     res.status(500).json({message: "Internal server error", error: error.message})
   }
 }
+//login user
 const loginUser = async (req, res) => {
   try{
     const {email, password} = req.body;
